@@ -10,7 +10,7 @@ import (
 	"net/http"
 )
 
-const API_KEY = "vetoapikey123"
+const API_KEY = "vetoapikey123" // Dummy Key for now, this can be sent to github just change in production
 
 func main() {
 	// Initialize server mux
